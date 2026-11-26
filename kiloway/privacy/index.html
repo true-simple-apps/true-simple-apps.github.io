@@ -107,7 +107,7 @@ footer p { margin: 0 0 4px; }
 <main>
 <h1>Privacy Policy for Kiloway</h1>
 
-<p><strong>Effective date:</strong> November 3, 2026</p>
+<p><strong>Effective date:</strong> November 26, 2026</p>
 
 <p>Kiloway ("the app") helps you log meals by chatting with an AI assistant and keep track of your weight. This policy explains what data the app uses, where it goes, and the choices you have.</p>
 
@@ -128,7 +128,9 @@ footer p { margin: 0 0 4px; }
 <li><strong>Your profile picture:</strong> the symbol you pick, or the photo you choose from your library, saved as a small image inside the app.</li>
 <li><strong>Your targets:</strong> daily calorie and macronutrient goals.</li>
 <li><strong>Your logs:</strong> meals, weights, goal journeys, and your meal chat history, including the photos you sent in the chat.</li>
+<li><strong>Your Challenge progress:</strong> the days you logged in each billing period, your stamps, and your coupons.</li>
 <li><strong>Your settings</strong>, such as units, appearance, chat language, reminders, and whether AI meal logging is turned on.</li>
+<li><strong>A safety copy:</strong> before an app update changes how your data is stored, the app keeps one copy of your data on your iPhone, so it can try again if the update fails.</li>
 </ul>
 
 <p>The app has no cloud sync and no account, so this data isn't copied to other devices. If you back up your iPhone with iCloud Backup or to a computer, the app's data is included in that backup, like the data of other apps. Apple stores iCloud backups under your Apple ID; we can't access them.</p>
@@ -172,15 +174,17 @@ footer p { margin: 0 0 4px; }
 
 <h2>Notifications</h2>
 
-<p>Morning messages and lunch and dinner reminders are local notifications. The app creates them on your iPhone from your own data and schedules them there; we don't send push notifications and don't receive this data. Notifications on the lock screen don't show calorie numbers. You can turn each of them off in Settings.</p>
+<p>Morning messages, lunch and dinner reminders, and the reminder to use a Challenge coupon are local notifications. The app creates them on your iPhone from your own data and schedules them there; we don't send push notifications and don't receive this data. Notifications on the lock screen don't show calorie numbers. You can turn each of them off in Settings.</p>
 
 <h2>Subscription</h2>
 
 <p>AI meal logging needs a subscription after your free messages. Purchases, free trials, and payments are handled entirely by Apple through the App Store, under Apple's own terms and privacy policy. We don't receive your payment details or your Apple ID. The app checks your subscription status on your iPhone through Apple's StoreKit and doesn't send it to our server. The number of free messages you've used is stored only on your iPhone, in the Keychain.</p>
 
+<p><strong>Challenge coupons:</strong> when you tap Use on a coupon, Apple needs our signature on the discount. The app asks our server for it, sending only which discount and which subscription it's for. Our server signs it with our App Store key and returns it; it doesn't store the request, and it never sees your logs. Apple then shows the purchase sheet, where you confirm.</p>
+
 <h2>Usage limits</h2>
 
-<p>To prevent abuse and keep costs under control, our server limits how many requests can be made per day. To do this, the app creates a random identifier that is stored in your device's Keychain. This identifier is not linked to your name, Apple ID, or any other identifier. It is sent with each AI, translation, and feedback request, together with your IP address, which every internet request includes.</p>
+<p>To prevent abuse and keep costs under control, our server limits how many requests can be made per day. To do this, the app creates a random identifier that is stored in your device's Keychain. This identifier is not linked to your name, Apple ID, or any other identifier. It is sent with each AI, translation, feedback, and coupon request, together with your IP address, which every internet request includes.</p>
 
 <p>Our server never stores this identifier or your IP address in readable form. It stores only a salted one-way hash of each, together with daily request counts, and deletes these records automatically after two days. We also keep anonymous daily totals for each day, such as how many devices used the assistant and how many reached the daily limit. These totals contain no identifier, hash, IP address, or message content and can't be linked to you.</p>
 
@@ -212,6 +216,12 @@ footer p { margin: 0 0 4px; }
 
 <p>You can turn this off in Settings, or remove access in the Health app under Sharing &gt; Apps.</p>
 
+<h2>App Attest</h2>
+
+<p>To make sure requests to our server come from the real Kiloway app, the app uses Apple's App Attest service. The first time the app contacts our server, your iPhone creates a key in its secure hardware, and Apple confirms that the key belongs to a genuine copy of Kiloway. For this, your iPhone contacts Apple directly, under Apple's own privacy policy. After that, the app signs each AI, translation, feedback, and coupon request with this key, and our server checks the signature before doing anything else. Requests without a valid signature are rejected.</p>
+
+<p>Our server stores only a salted one-way hash of the key's identifier, the key's public part, and a counter that stops old requests from being sent again. It also briefly stores a one-time random challenge, for up to five minutes, while the key is being confirmed. None of this contains your device identifier, IP address, messages, or logs, and it can't be linked to you. Because it can't be linked to you, "Delete all data" in the app doesn't remove it; we keep it with no fixed end date. A new key is created after you delete and reinstall the app or move to a new iPhone.</p>
+
 <h2>This website</h2>
 
 <p>This website is hosted on GitHub Pages, a service of GitHub, Inc. (United States). GitHub logs the IP address of every visitor for security purposes, whether or not the visitor is signed in to GitHub. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> for details. This website uses no cookies, no analytics, and no external fonts or other third-party content.</p>
@@ -230,7 +240,7 @@ footer p { margin: 0 0 4px; }
 <ul>
 <li><strong>AI meal analysis (messages and photos):</strong> your explicit consent (GDPR Art. 6(1)(a) and 9(2)(a)), which you give by agreeing to AI meal logging. Meal information can reveal information about your health, so we ask for your consent before any of it is sent. You can withdraw consent at any time by turning AI meal logging off.</li>
 <li><strong>Feedback:</strong> your consent, which you give by sending the form; for screenshots, your explicit consent each time (Art. 9(2)(a)).</li>
-<li><strong>Usage limits, server logs, and the logs of this website:</strong> our legitimate interest in keeping the service secure, preventing abuse, and controlling costs (Art. 6(1)(f)).</li>
+<li><strong>Usage limits, App Attest, coupon signing, server logs, and the logs of this website:</strong> our legitimate interest in keeping the service secure, preventing abuse, and controlling costs (Art. 6(1)(f)).</li>
 </ul>
 
 <h2>How long data is kept</h2>
@@ -239,6 +249,7 @@ footer p { margin: 0 0 4px; }
 <li><strong>On your device:</strong> until you delete it or delete the app.</li>
 <li><strong>Meal messages and photos:</strong> not stored on our server; deleted by Anthropic within 30 days, except as described above.</li>
 <li><strong>Usage-limit records (hashes and counts):</strong> deleted after two days.</li>
+<li><strong>App Attest records (key hash, public key, counter):</strong> kept with no fixed end date; they can't be linked to anyone. One-time challenges: five minutes.</li>
 <li><strong>Supabase's technical request logs:</strong> currently one day.</li>
 <li><strong>Feedback:</strong> 12 months; screenshots 90 days.</li>
 <li><strong>Anonymous daily totals:</strong> kept to understand how the app is used; they can't be linked to anyone.</li>
@@ -247,7 +258,7 @@ footer p { margin: 0 0 4px; }
 <h2>Your choices and rights</h2>
 
 <ul>
-<li><strong>Delete your data:</strong> Settings &gt; Delete all data removes your meals, chats and their photos, weights, goal journeys, profile (including your name and profile picture), settings, and consent from the device. Deleting the app also removes them. It doesn't affect your data in Apple Health, your subscription (which belongs to your Apple ID), the random identifier and free-message count in the Keychain, or feedback you've already sent.</li>
+<li><strong>Delete your data:</strong> Settings &gt; Delete all data removes your meals, chats and their photos, weights, goal journeys, profile (including your name and profile picture), settings, and consent from the device. Deleting the app also removes them. It doesn't affect your data in Apple Health, your subscription (which belongs to your Apple ID), the random identifier and free-message count in the Keychain, the anonymous App Attest records on our server, or feedback you've already sent.</li>
 <li><strong>Withdraw consent:</strong> turn off AI meal logging or Apple Health access at any time.</li>
 <li><strong>Cancel your subscription:</strong> in your iPhone's Settings, under your name &gt; Subscriptions.</li>
 <li><strong>Your rights:</strong> depending on where you live, including under the GDPR, you may have the right to access, correct, delete, or restrict the processing of your personal data, to object to processing, to data portability, and to complain to your local data protection authority. We don't keep your data on our server, so in most cases there is nothing for us to access or delete. If you have a request, contact us at <a href="mailto:hello.alexmiao@gmail.com">hello.alexmiao@gmail.com</a>.</li>
@@ -261,6 +272,20 @@ footer p { margin: 0 0 4px; }
 
 <p>If we change this policy, we'll update the effective date above. If a change affects how your data is used, we'll also tell you in the app before it takes effect.</p>
 
+<h2 id="support">Help &amp; contact</h2>
+
+<p>For help with Kiloway, write to <a href="mailto:hello.alexmiao@gmail.com">hello.alexmiao@gmail.com</a>. The feedback form in the app is anonymous, so we can't reply to it; if you'd like an answer, please send an email.</p>
+
+<p><strong>How does Kiloway count calories?</strong> The AI estimates calories and macronutrients from what you write or photograph, using typical portions. It's an estimate, not a measurement. Adding the amount, such as "2 eggs" or "150 g rice", makes it more accurate.</p>
+
+<p><strong>An estimate looks wrong. How do I fix it?</strong> Tap the entry to change the amount or the numbers, or tell the chat, for example "the pasta was a small portion".</p>
+
+<p><strong>Why can't I send more messages today?</strong> To keep the service running, each iPhone can send a limited number of AI messages per day. The limit resets at midnight UTC. You can still add and edit food by hand at any time.</p>
+
+<p><strong>How do I cancel my subscription?</strong> Subscriptions are handled by Apple. On your iPhone, open Settings, tap your name, then Subscriptions, and choose Kiloway.</p>
+
+<p><strong>What happens to my data on a new iPhone, or if I delete the app?</strong> Kiloway has no account or cloud sync; your data is only on your iPhone. It moves to a new iPhone with your iCloud Backup or with Quick Start. Deleting the app deletes your data, unless you have a backup. To delete everything on purpose, go to Settings &gt; Delete all data.</p>
+
 <h2>Contact</h2>
 
 <p>Yiwei Miao<br>
@@ -273,6 +298,7 @@ Germany<br>
 <nav aria-label="Site">
 <a href="/">Kiloway</a>
 <a href="/kiloway/privacy/">Privacy Policy</a>
+<a href="/kiloway/privacy/#support">Support</a>
 <a href="/impressum/">Impressum</a>
 </nav>
 <p><a href="mailto:hello.alexmiao@gmail.com">hello.alexmiao@gmail.com</a></p>
