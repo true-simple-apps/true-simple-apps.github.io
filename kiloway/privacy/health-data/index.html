@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consumer Health Data Privacy Policy</title>
+<meta name="description" content="How the Kiloway iPhone app handles consumer health data under US state laws.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222.5%22%20fill%3D%22%23FBF8F2%22/%3E%3Cg%20transform%3D%22translate%286%206.24%29%20scale%280.88%29%22%20fill%3D%22%239A2A16%22%3E%3Cpath%20d%3D%22M60%2034.5%20C52%2039%2044.5%2046.5%2044%2057.5%20C43.6%2066.5%2043%2076.5%2040%2084.5%20C48%2080%2055.5%2072.5%2056%2061.5%20C56.4%2052.5%2057%2042.5%2060%2034.5%20Z%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2221.5%22%20r%3D%226.3%22/%3E%3C/g%3E%3C/svg%3E">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #F7F2E8; --surface: #FFFFFF; --text: #1E1B16; --muted: #6B645A; --rule: #E2DBCF;
+  --link: #2C4A7A; --saffron: #AD6E0C; --saffron-text: #8A5708; --saffron-tint: #F3E8D3;
+  --action: #1F2A44; --on-action: #FFFFFF; --ring-off: #BDB2A0;
+  --weight: #2C4A7A; --privacy: #2F7A72; --coral: #C2603A;
+  --icon-bg: #FBF8F2; --icon-fg: #9A2A16; --shadow: rgba(60, 45, 20, 0.14);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14130F; --surface: #201E19; --text: #F5F1EA; --muted: #A8A196; --rule: #34312A;
+    --link: #9DB6E0; --saffron: #E9B45A; --saffron-text: #E9B45A; --saffron-tint: #2A2516;
+    --action: #E9B45A; --on-action: #1E1B16; --ring-off: #5A544A;
+    --weight: #9DB6E0; --privacy: #6CC2B7; --coral: #E98A64;
+    --icon-bg: #201E19; --icon-fg: #E5735A; --shadow: rgba(0, 0, 0, 0.5);
+  }
+}
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+main, footer { max-width: 680px; margin: 0 auto; padding: 40px 20px 64px; }
+h1, h2 { font-family: ui-serif, "New York", Georgia, serif; font-weight: 600; line-height: 1.25; }
+h1 { font-size: 2em; margin: 0 0 16px; }
+h2 { font-size: 1.35em; margin: 40px 0 8px; padding-top: 24px; border-top: 1px solid var(--rule); }
+h3 { font-size: 1em; font-weight: 600; line-height: 1.4; margin: 28px 0 4px; }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 1.3em; }
+li { margin-bottom: 6px; }
+a { color: var(--link); overflow-wrap: anywhere; }
+strong { font-weight: 600; }
+footer { padding-top: 24px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.94em; }
+footer nav { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-bottom: 8px; }
+footer p { margin: 0 0 4px; }
+
+/* Home page */
+.home main, .home footer { max-width: 880px; }
+.home footer { text-align: center; }
+.home footer nav { justify-content: center; }
+.hero { text-align: center; padding: 32px 0 48px; }
+.app-icon {
+  display: block; width: 128px; height: 128px; margin: 0 auto 28px;
+  border-radius: 28px; box-shadow: 0 12px 32px var(--shadow), 0 2px 6px var(--shadow);
+}
+.icon-bg { fill: var(--icon-bg); }
+.icon-fg { fill: var(--icon-fg); }
+.brand {
+  margin: 0 0 12px; color: var(--saffron-text); font-weight: 600;
+  font-size: 0.82em; letter-spacing: 0.14em; text-transform: uppercase;
+}
+.hero h1 { font-size: 2.9em; line-height: 1.12; letter-spacing: -0.01em; max-width: 13em; margin: 0 auto 16px; }
+.tagline { color: var(--muted); font-size: 1.2em; line-height: 1.45; max-width: 24em; margin: 0 auto 28px; }
+.status {
+  display: inline-block; margin: 0; padding: 10px 22px; border-radius: 999px;
+  background: var(--action); color: var(--on-action); font-weight: 600;
+}
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 16px; }
+.card { background: var(--surface); border-radius: 20px; padding: 24px; }
+.card h2 { font-size: 1.2em; margin: 16px 0 6px; padding: 0; border: 0; }
+.card p { margin: 0; color: var(--muted); }
+.glyph {
+  display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%;
+  color: var(--c); background: color-mix(in srgb, var(--c) 15%, transparent);
+}
+.glyph svg {
+  width: 26px; height: 26px; fill: none; stroke: currentColor;
+  stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
+}
+.glyph .ring-off { stroke: var(--ring-off); }
+.challenge, .pricing { margin-top: 16px; border-radius: 20px; padding: 28px 24px; }
+.challenge { background: var(--saffron-tint); text-align: center; }
+.challenge .glyph { margin: 0 auto; }
+.challenge h2 { font-size: 1.6em; margin: 14px 0 8px; padding: 0; border: 0; }
+.challenge > p { max-width: 30em; margin: 0 auto 20px; }
+.tiers {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(5em, 1fr)); gap: 8px;
+  max-width: 420px; list-style: none; margin: 0 auto; padding: 0;
+}
+.tiers li {
+  margin: 0; padding: 10px 6px; border-radius: 14px; background: var(--surface);
+  color: var(--muted); line-height: 1.3;
+}
+.tiers strong {
+  display: block; white-space: nowrap; color: var(--saffron-text);
+  font-family: ui-serif, "New York", Georgia, serif; font-size: 1.15em;
+}
+.pricing { background: var(--surface); }
+.pricing h2 { margin: 0 0 10px; padding: 0; border: 0; }
+.pricing p:last-child { margin-bottom: 0; }
+.facts { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 32px; margin-top: 40px; }
+.facts p { margin: 0; }
+@media (max-width: 480px) { .hero h1 { font-size: 2.2em; } }
+.nowrap { white-space: nowrap; }
+.note { margin: 16px 0 0; color: var(--muted); font-size: 0.94em; text-align: center; }
+</style>
+</head>
+<body class="text">
+<main>
+<h1>Consumer Health Data Privacy Policy</h1>
+
+<p><strong>Effective date:</strong> December 13, 2026</p>
+
+<p>This policy is for people in Washington, Nevada, Connecticut and other US states with consumer health data laws. It explains how Kiloway, the iPhone app made by Yiwei Miao ("we", "us"), handles consumer health data. For everything else, see our <a href="/kiloway/privacy/">Privacy Policy</a>.</p>
+
+<h2>Consumer health data we collect</h2>
+
+<p>Some of these laws count data as "collected" even when it stays on your device, so this list includes data the app keeps only on your iPhone, which we never receive.</p>
+
+<ul>
+<li><strong>Meal information sent to the AI assistant</strong>, only after you turn on AI meal logging: your meal chat messages and the photos you attach, that day's food entries, and your daily calorie and macronutrient targets and how much of them is left.</li>
+<li><strong>Feedback screenshots</strong>, only if you attach them and tick the consent box: they may show your meals or weight.</li>
+<li><strong>Data kept only on your iPhone</strong>, which we never receive: your profile (age, sex, height, goal, goal weight and activity level), your weights, including any read from Apple Health, and your meals, chats and targets.</li>
+</ul>
+
+<h2>Why we collect it and how we use it</h2>
+
+<ul>
+<li><strong>Meal information sent to the AI assistant:</strong> only to estimate calories and macronutrients, log your meals, and answer your nutrition questions. Our server passes it to the AI service and doesn't store it.</li>
+<li><strong>Feedback screenshots:</strong> only to improve the app. They are deleted automatically after 90 days.</li>
+<li><strong>Data kept only on your iPhone:</strong> only to show your plan, logs and progress in the app.</li>
+</ul>
+
+<p>We don't use consumer health data for advertising.</p>
+
+<h2>Where it comes from</h2>
+
+<ul>
+<li>From you, when you use the app.</li>
+<li>From Apple Health, if you allow the app to read your weight. Those weights stay on your iPhone.</li>
+<li>From the AI service's estimates of calories and macronutrients, based on what you write or photograph.</li>
+</ul>
+
+<h2>Who we share it with</h2>
+
+<p>We don't sell consumer health data, and we don't share it with third parties or affiliates. We have no affiliates. Two service providers process it only on our behalf, under written agreements:</p>
+
+<ul>
+<li><strong>Supabase</strong>, which hosts our server and stores feedback, in the European Union.</li>
+<li><strong>Anthropic</strong>, the AI service that analyzes your meal messages and photos.</li>
+</ul>
+
+<h2>Your rights and how to use them</h2>
+
+<ul>
+<li><strong>Withdraw consent:</strong> turn off AI meal logging in Settings; after that, nothing from your chat is sent. You can also turn off Apple Health access in Settings.</li>
+<li><strong>Delete:</strong> Settings &gt; Delete all data deletes everything the app keeps on your iPhone. We don't keep your meal messages or photos on our server, so there is nothing else of yours for us to delete. Feedback screenshots can't be linked to you, so we can't find them on request; they are deleted automatically after 90 days.</li>
+<li><strong>Confirm and access:</strong> you can ask us to confirm whether we collect, share or sell your consumer health data, to access it, and for a list of the third parties and affiliates we have shared it with. We share it with none.</li>
+<li><strong>How to ask:</strong> email <a href="mailto:hello.alexmiao@gmail.com">hello.alexmiao@gmail.com</a>. You don't need an account. We answer free of charge within 45 days. If we need more time, we'll tell you why within those 45 days and take at most 45 more.</li>
+<li><strong>Appeal:</strong> if we decline your request, you can appeal by replying to our answer with "Appeal". We answer in writing within 45 days. If we still decline, we'll tell you how to contact your state's attorney general.</li>
+</ul>
+
+<h2>Changes to this policy</h2>
+
+<p>If we change this policy, we'll update the effective date above. Before we collect or use consumer health data in a new way or for a new purpose, we'll tell you in the app and ask for your consent.</p>
+
+<h2>Contact</h2>
+
+<p>Yiwei Miao<br>
+Vinckestraße 29<br>
+40470 Düsseldorf<br>
+Germany<br>
+<a href="mailto:hello.alexmiao@gmail.com">hello.alexmiao@gmail.com</a></p>
+</main>
+<footer>
+<nav aria-label="Site">
+<a href="/">Kiloway</a>
+<a href="/kiloway/privacy/">Privacy Policy</a>
+<a href="/kiloway/privacy/#support">Support</a>
+<a href="/kiloway/privacy/health-data/">Consumer Health Data</a>
+<a href="/impressum/">Impressum</a>
+</nav>
+<p><a href="mailto:hello.alexmiao@gmail.com">hello.alexmiao@gmail.com</a></p>
+<p>Made by Yiwei Miao</p>
+</footer>
+</body>
+</html>
